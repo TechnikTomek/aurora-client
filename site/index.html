@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Client — mod Fabric dla Minecraft 1.21.11</title>
+<meta name="description" content="Aurora Client: mod Fabric z ClickGUI, HUD i wizualnymi modułami PvP dla Minecraft Java 1.21.11, plus launcher dla Windows i macOS.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="aurora" aria-hidden="true">
+	<span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span>
+</div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav glass">
+	<a class="brand" href="#"><img src="icon.png" alt="" width="28" height="28"><span>AURORA</span> client</a>
+	<nav>
+		<a href="#funkcje">Funkcje</a>
+		<a href="#zrzuty">Zrzuty</a>
+		<a href="#bezpieczenstwo">Zasady</a>
+		<a class="repo-link" href="#pobierz">Pobierz</a>
+	</nav>
+</header>
+
+<main>
+<section class="hero">
+	<div class="hero-text">
+		<p class="eyebrow">Minecraft Java 1.21.11 · Fabric Loader 0.20.1</p>
+		<h1>Czysty HUD i wygodne ClickGUI.<br><span>Bez oszukiwania.</span></h1>
+		<p class="lead">Aurora to zwykły mod Fabric: konfigurowalny HUD, wizualne dodatki PvP i ruchu oraz launcher, który instaluje wszystko w osobnym profilu jednym kliknięciem. Twoje mody i światy zostają nietknięte.</p>
+		<div class="cta">
+			<a class="btn primary" href="#pobierz">Pobierz launcher</a>
+			<a class="btn glass" href="#zrzuty">Zobacz zrzuty</a>
+		</div>
+		<ul class="facts glass">
+			<li><b>30</b> modułów</li>
+			<li><b>PL / EN</b></li>
+			<li><b>Windows · macOS</b></li>
+			<li><b>Fabric</b> 0.20.1</li>
+		</ul>
+	</div>
+	<figure class="hero-shot glass">
+		<img src="../docs/screenshots/produkcja-clickgui.png" alt="ClickGUI Aurora w grze" width="1280" height="720">
+	</figure>
+</section>
+
+<section id="funkcje">
+	<h2>Funkcje</h2>
+	<div class="grid">
+		<article class="card glass">
+			<h3>HUD</h3>
+			<p>FPS, ping, CPS, keystrokes, koordynaty z przeliczeniem Nether, kierunek, zbroja z wytrzymałością, efekty mikstur, licznik totemów, zegar, lista aktywnych modułów.</p>
+		</article>
+		<article class="card glass">
+			<h3>PvP (tylko wizualne)</h3>
+			<p>Własny celownik, kolor trafienia, niski ogień, niska tarcza, licznik combo, wskaźnik cooldownu ataku, statystyki sesji.</p>
+		</article>
+		<article class="card glass">
+			<h3>Ruch</h3>
+			<p>Toggle sprint i sneak, płynny zoom, freelook (domyślnie wyłączony, z ostrzeżeniem), wskaźnik prędkości.</p>
+		</article>
+		<article class="card glass">
+			<h3>Sandbox</h3>
+			<p>Fly, speed, high jump, step, fullbright, freecam. <b>Działają wyłącznie w lokalnym singleplayerze.</b></p>
+		</article>
+		<article class="card glass">
+			<h3>ClickGUI i edytor HUD</h3>
+			<p>Prawy Shift. Wyszukiwarka, suwaki, color picker, wybór klawisza. Elementy HUD przeciągasz, skalujesz kółkiem i przyciągasz do siatki.</p>
+		</article>
+		<article class="card glass">
+			<h3>Profile</h3>
+			<p>Konfiguracje w plikach JSON: tworzenie, przełączanie, import i eksport. Możesz mieć osobny profil do PvP i do budowania.</p>
+		</article>
+	</div>
+</section>
+
+<section id="zrzuty">
+	<h2>Zrzuty ekranu</h2>
+	<p class="note">Prawdziwe zrzuty z gry i launchera. Zrobione w środowisku bez karty graficznej, stąd niski licznik FPS.</p>
+	<div class="gallery">
+		<figure class="glass shot"><img loading="lazy" src="../docs/screenshots/produkcja-hud.png" alt=""><figcaption>HUD po instalacji launcherem</figcaption></figure>
+		<figure class="glass shot"><img loading="lazy" src="../docs/screenshots/clickgui-wyszukiwarka.png" alt=""><figcaption>Wyszukiwarka i ostrzeżenie przy freelooku</figcaption></figure>
+		<figure class="glass shot"><img loading="lazy" src="../docs/screenshots/clickgui-kolor.png" alt=""><figcaption>Color picker</figcaption></figure>
+		<figure class="glass shot"><img loading="lazy" src="../docs/screenshots/edytor-hud.png" alt=""><figcaption>Edytor HUD z siatką</figcaption></figure>
+		<figure class="glass shot"><img loading="lazy" src="../docs/screenshots/profile.png" alt=""><figcaption>Profile konfiguracji</figcaption></figure>
+		<figure class="glass shot"><img loading="lazy" src="../docs/screenshots/sandbox-lan-blokada.png" alt=""><figcaption>Sandbox zablokowany po otwarciu świata na LAN</figcaption></figure>
+		<figure class="glass shot"><img loading="lazy" src="../docs/screenshots/freecam.png" alt=""><figcaption>Freecam w singleplayerze</figcaption></figure>
+		<figure class="glass shot"><img loading="lazy" src="../docs/screenshots/launcher.png" alt=""><figcaption>Launcher po instalacji</figcaption></figure>
+	</div>
+</section>
+
+<section id="bezpieczenstwo" class="rules glass">
+	<h2>Zasady</h2>
+	<ul>
+		<li>Zwykły mod ładowany przez Fabric Loader. Żadnego wstrzykiwania do procesu ani omijania anticheatów.</li>
+		<li>Brak automatyzacji walki: nie ma killaury, aimbota, reacha, autoclickera ani velocity.</li>
+		<li>Moduły sandbox działają tylko w lokalnym singleplayerze. Na serwerze i w świecie otwartym na LAN są blokowane w kodzie, a stan gracza wraca do normy.</li>
+		<li>Launcher nigdy nie prosi o login ani hasło. Przycisk „Graj” otwiera oficjalny Minecraft Launcher.</li>
+	</ul>
+</section>
+
+<section id="pobierz">
+	<h2>Pobierz</h2>
+	<p class="version-line">Wersja <b data-version>1.0.0</b> · Minecraft 1.21.11</p>
+	<div class="grid downloads">
+		<a class="card glass dl" href="../downloads/Aurora-Launcher-Windows-x64-setup.exe" data-file="windows_exe" download>
+			<h3>Windows</h3>
+			<p>Instalator <code>.exe</code> <span class="size"></span></p>
+			<span class="alt">lub <span class="alt-link" data-href="../downloads/Aurora-Launcher-Windows-x64.msi">pakiet .msi</span></span>
+		</a>
+		<a class="card glass dl" href="../downloads/Aurora-Launcher-macOS-Apple-Silicon.dmg" data-file="macos_arm" download>
+			<h3>macOS Apple Silicon</h3>
+			<p>M1, M2, M3, M4 · <code>.dmg</code> <span class="size"></span></p>
+		</a>
+		<a class="card glass dl" href="../downloads/Aurora-Launcher-macOS-Intel.dmg" data-file="macos_intel" download>
+			<h3>macOS Intel</h3>
+			<p>Starsze Maki · <code>.dmg</code> <span class="size"></span></p>
+		</a>
+		<a class="card glass dl" href="../downloads/aurora-client.jar" data-file="jar" download>
+			<h3>Sam mod (.jar)</h3>
+			<p>Do folderu <code>mods</code> z Fabric Loader 0.20.1 i Fabric API <span class="size"></span></p>
+		</a>
+	</div>
+	<ol class="steps">
+		<li>Pobierz i uruchom launcher. Sam znajdzie folder <code>.minecraft</code>.</li>
+		<li>Kliknij <b>Zainstaluj</b>. Fabric, Fabric API i Aurora trafią do osobnego profilu.</li>
+		<li>Kliknij <b>Graj</b> i w oficjalnym launcherze wybierz profil <b>Aurora Client</b>.</li>
+		<li>W grze naciśnij <b>prawy Shift</b>.</li>
+	</ol>
+	<p class="note">Instalatory nie są podpisane, więc Windows SmartScreen i macOS Gatekeeper mogą pokazać ostrzeżenie. Na macOS otwórz aplikację przez prawy przycisk myszy i „Otwórz”.</p>
+</section>
+</main>
+
+<footer>
+	<p>Aurora Client · nie jest powiązany z Mojang Studios ani Microsoft.</p>
+</footer>
+
+<script>
+// Link do pakietu .msi wewnątrz karty Windows (karta sama jest linkiem do .exe).
+document.querySelectorAll('.alt-link').forEach(function (el) {
+	el.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); location.href = el.dataset.href; });
+});
+// Wersja i rozmiary plików z downloads/version.json (generowany przez CI).
+fetch('../downloads/version.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (v) {
+	if (!v) return;
+	document.querySelectorAll('[data-version]').forEach(function (el) { el.textContent = v.version; });
+	document.querySelectorAll('[data-file]').forEach(function (a) {
+		var f = v.files && v.files[a.dataset.file];
+		if (!f) return;
+		a.setAttribute('href', '../downloads/' + f.name);
+		var s = a.querySelector('.size');
+		if (s) s.textContent = '· ' + (f.size / 1048576).toFixed(1) + ' MB';
+	});
+}).catch(function () {});
+</script>
+</body>
+</html>

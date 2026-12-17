@@ -1,0 +1,32 @@
+{
+  "version": "1.0.0",
+  "minecraft": "1.21.11",
+  "built": "2026-12-17T12:07:34Z",
+  "files": {
+    "windows_exe": {
+      "name": "Aurora-Launcher-Windows-x64-setup.exe",
+      "size": 2781390,
+      "sha256": "db451f0cac28e0cbfe820fd58fe211bd5bc813f94312b4bce5f1b1a6c617fa14"
+    },
+    "windows_msi": {
+      "name": "Aurora-Launcher-Windows-x64.msi",
+      "size": 3850240,
+      "sha256": "921c94d43bd95f380b91fbf0929a461473eff61bfc17ff4a8fb0cfd1b47c356f"
+    },
+    "macos_arm": {
+      "name": "Aurora-Launcher-macOS-Apple-Silicon.dmg",
+      "size": 3352939,
+      "sha256": "7053ad1d7ae45c44bbaffaaf15c326402355def1de27df86dc27c4628fe5a866"
+    },
+    "macos_intel": {
+      "name": "Aurora-Launcher-macOS-Intel.dmg",
+      "size": 3613249,
+      "sha256": "887d3cf9c8e8378e7d8db2c95feeef3239c866117a4377951e1fb3a1bbc668c9"
+    },
+    "jar": {
+      "name": "aurora-client.jar",
+      "size": 160164,
+      "sha256": "400a249700aa8df17e225086eff0cd67868b61b0e457cc7f46bcc3e6e1f637a3"
+    }
+  }
+}
